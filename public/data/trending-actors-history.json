@@ -1,60 +1,5 @@
 [
   {
-    "week": "2026-09-07",
-    "actors": [
-      {
-        "name": "Yash (actor)",
-        "trendingScore": 70810,
-        "rank": 1
-      },
-      {
-        "name": "Kiara Advani",
-        "trendingScore": 59505,
-        "rank": 2
-      },
-      {
-        "name": "Nivin Pauly",
-        "trendingScore": 57342,
-        "rank": 3
-      },
-      {
-        "name": "Priyanka Chopra",
-        "trendingScore": 48181,
-        "rank": 4
-      },
-      {
-        "name": "Siddharth (actor)",
-        "trendingScore": 46492,
-        "rank": 5
-      },
-      {
-        "name": "Nayanthara",
-        "trendingScore": 45624,
-        "rank": 6
-      },
-      {
-        "name": "C. Joseph Vijay",
-        "trendingScore": 45393,
-        "rank": 7
-      },
-      {
-        "name": "Dulquer Salmaan",
-        "trendingScore": 43406,
-        "rank": 8
-      },
-      {
-        "name": "Alia Bhatt",
-        "trendingScore": 43059,
-        "rank": 9
-      },
-      {
-        "name": "Shah Rukh Khan",
-        "trendingScore": 42632,
-        "rank": 10
-      }
-    ]
-  },
-  {
     "week": "2026-09-14",
     "actors": [
       {
@@ -655,6 +600,61 @@
       {
         "name": "Amitabh Bachchan",
         "trendingScore": 47621,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "week": "2026-11-30",
+    "actors": [
+      {
+        "name": "Sai Pallavi",
+        "trendingScore": 73066,
+        "rank": 1
+      },
+      {
+        "name": "C. Joseph Vijay",
+        "trendingScore": 53646,
+        "rank": 2
+      },
+      {
+        "name": "Dulquer Salmaan",
+        "trendingScore": 51813,
+        "rank": 3
+      },
+      {
+        "name": "Shah Rukh Khan",
+        "trendingScore": 49138,
+        "rank": 4
+      },
+      {
+        "name": "Yash",
+        "trendingScore": 45911,
+        "rank": 5
+      },
+      {
+        "name": "Rajinikanth",
+        "trendingScore": 44760,
+        "rank": 6
+      },
+      {
+        "name": "Salman Khan",
+        "trendingScore": 43358,
+        "rank": 7
+      },
+      {
+        "name": "Dhanush",
+        "trendingScore": 41981,
+        "rank": 8
+      },
+      {
+        "name": "Amitabh Bachchan",
+        "trendingScore": 40351,
+        "rank": 9
+      },
+      {
+        "name": "Priyanka Chopra",
+        "trendingScore": 38864,
         "rank": 10
       }
     ]
