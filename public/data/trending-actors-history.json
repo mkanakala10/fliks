@@ -1,60 +1,5 @@
 [
   {
-    "week": "2026-09-21",
-    "actors": [
-      {
-        "name": "Jyothika",
-        "trendingScore": 312105,
-        "rank": 1
-      },
-      {
-        "name": "Suriya",
-        "trendingScore": 191844,
-        "rank": 2
-      },
-      {
-        "name": "Katrina Kaif",
-        "trendingScore": 79848,
-        "rank": 3
-      },
-      {
-        "name": "Salman Khan",
-        "trendingScore": 68843,
-        "rank": 4
-      },
-      {
-        "name": "Deepika Padukone",
-        "trendingScore": 65536,
-        "rank": 5
-      },
-      {
-        "name": "C. Joseph Vijay",
-        "trendingScore": 58710,
-        "rank": 6
-      },
-      {
-        "name": "Soori (actor)",
-        "trendingScore": 52520,
-        "rank": 7
-      },
-      {
-        "name": "Priyanka Chopra",
-        "trendingScore": 47413,
-        "rank": 8
-      },
-      {
-        "name": "Karthi",
-        "trendingScore": 46814,
-        "rank": 9
-      },
-      {
-        "name": "Nivin Pauly",
-        "trendingScore": 45607,
-        "rank": 10
-      }
-    ]
-  },
-  {
     "week": "2026-09-28",
     "actors": [
       {
@@ -655,6 +600,61 @@
       {
         "name": "Srinidhi Shetty",
         "trendingScore": 37071,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "week": "2026-12-14",
+    "actors": [
+      {
+        "name": "Sara Ali Khan",
+        "trendingScore": 99548,
+        "rank": 1
+      },
+      {
+        "name": "Saif Ali Khan",
+        "trendingScore": 95833,
+        "rank": 2
+      },
+      {
+        "name": "Nazriya Nazim",
+        "trendingScore": 68760,
+        "rank": 3
+      },
+      {
+        "name": "Salman Khan",
+        "trendingScore": 64484,
+        "rank": 4
+      },
+      {
+        "name": "Shraddha Kapoor",
+        "trendingScore": 62466,
+        "rank": 5
+      },
+      {
+        "name": "Rajinikanth",
+        "trendingScore": 45853,
+        "rank": 6
+      },
+      {
+        "name": "Suriya",
+        "trendingScore": 41581,
+        "rank": 7
+      },
+      {
+        "name": "Shah Rukh Khan",
+        "trendingScore": 40151,
+        "rank": 8
+      },
+      {
+        "name": "Alia Bhatt",
+        "trendingScore": 34325,
+        "rank": 9
+      },
+      {
+        "name": "Fahadh Faasil",
+        "trendingScore": 32692,
         "rank": 10
       }
     ]
