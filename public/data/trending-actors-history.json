@@ -1,60 +1,5 @@
 [
   {
-    "week": "2026-09-28",
-    "actors": [
-      {
-        "name": "Nani (actor)",
-        "trendingScore": 117020,
-        "rank": 1
-      },
-      {
-        "name": "Salman Khan",
-        "trendingScore": 52192,
-        "rank": 2
-      },
-      {
-        "name": "Shah Rukh Khan",
-        "trendingScore": 50953,
-        "rank": 3
-      },
-      {
-        "name": "Tamannaah Bhatia",
-        "trendingScore": 49148,
-        "rank": 4
-      },
-      {
-        "name": "Katrina Kaif",
-        "trendingScore": 48043,
-        "rank": 5
-      },
-      {
-        "name": "Jyothika",
-        "trendingScore": 47758,
-        "rank": 6
-      },
-      {
-        "name": "Suriya",
-        "trendingScore": 47292,
-        "rank": 7
-      },
-      {
-        "name": "C. Joseph Vijay",
-        "trendingScore": 46201,
-        "rank": 8
-      },
-      {
-        "name": "Siddharth (actor)",
-        "trendingScore": 45286,
-        "rank": 9
-      },
-      {
-        "name": "Priyanka Chopra",
-        "trendingScore": 43221,
-        "rank": 10
-      }
-    ]
-  },
-  {
     "week": "2026-10-05",
     "actors": [
       {
@@ -655,6 +600,61 @@
       {
         "name": "Fahadh Faasil",
         "trendingScore": 32692,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "week": "2026-12-21",
+    "actors": [
+      {
+        "name": "Shah Rukh Khan",
+        "trendingScore": 66020,
+        "rank": 1
+      },
+      {
+        "name": "G. V. Prakash Kumar",
+        "trendingScore": 50180,
+        "rank": 2
+      },
+      {
+        "name": "Shraddha Kapoor",
+        "trendingScore": 46250,
+        "rank": 3
+      },
+      {
+        "name": "Salman Khan",
+        "trendingScore": 41793,
+        "rank": 4
+      },
+      {
+        "name": "Saif Ali Khan",
+        "trendingScore": 40789,
+        "rank": 5
+      },
+      {
+        "name": "Yami Gautam",
+        "trendingScore": 39533,
+        "rank": 6
+      },
+      {
+        "name": "Sara Ali Khan",
+        "trendingScore": 36739,
+        "rank": 7
+      },
+      {
+        "name": "Priyanka Chopra",
+        "trendingScore": 33266,
+        "rank": 8
+      },
+      {
+        "name": "Siddharth",
+        "trendingScore": 29574,
+        "rank": 9
+      },
+      {
+        "name": "Nazriya Nazim",
+        "trendingScore": 28120,
         "rank": 10
       }
     ]
