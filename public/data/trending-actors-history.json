@@ -1,60 +1,5 @@
 [
   {
-    "week": "2026-10-05",
-    "actors": [
-      {
-        "name": "Nivin Pauly",
-        "trendingScore": 85318,
-        "rank": 1
-      },
-      {
-        "name": "Fahadh Faasil",
-        "trendingScore": 63904,
-        "rank": 2
-      },
-      {
-        "name": "Ajay Devgn",
-        "trendingScore": 52726,
-        "rank": 3
-      },
-      {
-        "name": "C. Joseph Vijay",
-        "trendingScore": 48952,
-        "rank": 4
-      },
-      {
-        "name": "Tamannaah Bhatia",
-        "trendingScore": 48116,
-        "rank": 5
-      },
-      {
-        "name": "Amitabh Bachchan",
-        "trendingScore": 44409,
-        "rank": 6
-      },
-      {
-        "name": "Salman Khan",
-        "trendingScore": 44074,
-        "rank": 7
-      },
-      {
-        "name": "Priyanka Chopra",
-        "trendingScore": 42413,
-        "rank": 8
-      },
-      {
-        "name": "Sundeep Kishan",
-        "trendingScore": 40330,
-        "rank": 9
-      },
-      {
-        "name": "Shah Rukh Khan",
-        "trendingScore": 40151,
-        "rank": 10
-      }
-    ]
-  },
-  {
     "week": "2026-10-12",
     "actors": [
       {
@@ -655,6 +600,61 @@
       {
         "name": "Nazriya Nazim",
         "trendingScore": 28120,
+        "rank": 10
+      }
+    ]
+  },
+  {
+    "week": "2026-12-28",
+    "actors": [
+      {
+        "name": "Shah Rukh Khan",
+        "trendingScore": 144093,
+        "rank": 1
+      },
+      {
+        "name": "Dulquer Salmaan",
+        "trendingScore": 84767,
+        "rank": 2
+      },
+      {
+        "name": "Salman Khan",
+        "trendingScore": 70548,
+        "rank": 3
+      },
+      {
+        "name": "Siddharth",
+        "trendingScore": 55803,
+        "rank": 4
+      },
+      {
+        "name": "Deepika Padukone",
+        "trendingScore": 50510,
+        "rank": 5
+      },
+      {
+        "name": "Priyanka Chopra",
+        "trendingScore": 46801,
+        "rank": 6
+      },
+      {
+        "name": "Mammootty",
+        "trendingScore": 39726,
+        "rank": 7
+      },
+      {
+        "name": "Abhishek Bachchan",
+        "trendingScore": 39212,
+        "rank": 8
+      },
+      {
+        "name": "Hrithik Roshan",
+        "trendingScore": 37945,
+        "rank": 9
+      },
+      {
+        "name": "Shraddha Kapoor",
+        "trendingScore": 36828,
         "rank": 10
       }
     ]
